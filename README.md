@@ -45,11 +45,11 @@ interactive-spider-cursor-animation/
 No build step or package installation required.
 
 1. **Open directly**: Open `index.html` in any modern browser.
-2. **Via the [Playground](../../README.md) dashboard** (from the repository root): Run `node server.js` (or `start-playground.bat` on Windows) and open `http://localhost:8000/#interactive-spider-cursor-animation`.
-3. **Standalone local server** (from this folder):
+2. **Local server** (optional, from this folder):
    ```bash
    python -m http.server 8000
    ```
+   Then open `http://localhost:8000`.
 
 ## Tech Stack
 
